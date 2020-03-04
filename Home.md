@@ -8,3 +8,4 @@ Welcome to the yafe-template wiki!
 - husky
 - lint-staged
 - commitlint (https://github.com/conventional-changelog/commitlint)
+- front-end clean architecture
